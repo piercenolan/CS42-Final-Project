@@ -1,0 +1,76 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class PlayerMovement : MonoBehaviour
+{
+    private Rigidbody2D body;
+    [SerializeField] private float speed;
+    [SerializeField] private float jump;
+    [SerializeField] private float wallJump;
+    [SerializeField] private float wallJumpLock = 0.2f;
+    private bool grounded;
+    private bool walled;
+    private int wallSide; //-1 left, 1 right
+    private float wallJumpTimer;
+    private void Awake()
+    {
+        body = GetComponent<Rigidbody2D>();
+    }
+
+    private void Update()
+    {
+        // Countdown timer for movement lock
+        if (wallJumpTimer > 0)
+        {
+            wallJumpTimer -= Time.deltaTime;
+        }
+
+        // Horizontal movement only if timer expired
+        if (wallJumpTimer <= 0)
+        {
+            body.velocity = new Vector2(Input.GetAxis("Horizontal") * speed, body.velocity.y);
+        }
+
+        if (Input.GetKey(KeyCode.Space) && grounded)
+        {
+            body.velocity = new Vector2(body.velocity.x, jump);
+        }
+        else if (Input.GetKeyDown(KeyCode.Space) && walled && !grounded)
+        {
+            // Jump away from the wall
+            body.velocity = new Vector2(-wallSide * wallJump, jump);
+            wallJumpTimer = wallJumpLock;
+        }
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Ground"))
+        {
+            grounded = true;
+        }
+        else if (collision.gameObject.CompareTag("Wall"))
+        {
+            walled = true;
+
+            // Decide which side the wall is on by comparing positions
+            if (collision.transform.position.x > transform.position.x)
+                wallSide = 1;  // Wall is to the right
+            else
+                wallSide = -1; // Wall is to the left
+        }
+    }
+
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Ground"))
+        {
+            grounded = false;
+        }
+        else if (collision.gameObject.CompareTag("Wall"))
+        {
+            walled = false;
+        }
+    }
+}
