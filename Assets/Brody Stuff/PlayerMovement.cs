@@ -11,7 +11,8 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float wallJumpLock = 0.2f;
     private bool grounded;
     private bool walled;
-    private int wallSide; //-1 left, 1 right
+    private int wallSide; //-1 right, 1 left
+    private int groundSide; //-1 above 1 below
     private float wallJumpTimer;
     private void Awake()
     {
@@ -34,12 +35,15 @@ public class PlayerMovement : MonoBehaviour
 
         if (Input.GetKey(KeyCode.Space) && grounded)
         {
-            body.velocity = new Vector2(body.velocity.x, jump);
+            if (groundSide == 1)
+            {
+                body.velocity = new Vector2(body.velocity.x, jump);
+            }
         }
         else if (Input.GetKeyDown(KeyCode.Space) && walled && !grounded)
         {
             // Jump away from the wall
-            body.velocity = new Vector2(-wallSide * wallJump, jump);
+            body.velocity = new Vector2(wallSide * wallJump, jump);
             wallJumpTimer = wallJumpLock;
         }
     }
@@ -49,6 +53,10 @@ public class PlayerMovement : MonoBehaviour
         if (collision.gameObject.CompareTag("Ground"))
         {
             grounded = true;
+            if (collision.transform.position.y > transform.position.y)
+                groundSide = -1;  // ground is above
+            else
+                groundSide = 1; // ground is below
         }
         else if (collision.gameObject.CompareTag("Wall"))
         {
@@ -56,9 +64,9 @@ public class PlayerMovement : MonoBehaviour
 
             // Decide which side the wall is on by comparing positions
             if (collision.transform.position.x > transform.position.x)
-                wallSide = 1;  // Wall is to the right
+                wallSide = -1;  // Wall is to the right
             else
-                wallSide = -1; // Wall is to the left
+                wallSide = 1; // Wall is to the left
         }
     }
 
