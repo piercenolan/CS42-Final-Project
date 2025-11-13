@@ -22,21 +22,18 @@ public class Deadzone : MonoBehaviour
 
             gameOver = true;
             Debug.Log("💀 Deadzone triggered by: " + collision.name);
-
-            if (reloadSceneOnTrigger)
+            // Tell the GameManager the game is over
+            if (GameManager.Instance != null)
             {
-                // Optional: reload current scene for testing
-                UnityEngine.SceneManagement.SceneManager.LoadScene(
-                    UnityEngine.SceneManagement.SceneManager.GetActiveScene().name
-                );
+                GameManager.Instance.GameOver();
             }
             else
             {
-                // Placeholder behavior until GameManager or Player scripts exist
-                Debug.Log("Game Over (placeholder) - Add GameManager or player death later.");
-                collision.gameObject.SetActive(false); // just hides the object for now
+                Debug.LogWarning("No GameManager found in scene!");
             }
+
+            // Optionally disable the player
+            collision.gameObject.SetActive(false);
         }
     }
 }
-
