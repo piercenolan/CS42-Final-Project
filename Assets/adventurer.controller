@@ -68,7 +68,11 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
+<<<<<<< Updated upstream
   m_Motion: {fileID: 7400000, guid: bca13f6f76f9b4e5589c358296d4f5e6, type: 2}
+=======
+  m_Motion: {fileID: 7400000, guid: f6032acbe5e7c4f3ba8ac1bae5d5fcab, type: 2}
+>>>>>>> Stashed changes
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
