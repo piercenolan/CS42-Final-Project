@@ -16,24 +16,25 @@ public class Deadzone : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag(targetTag))
+        if (!collision.CompareTag(targetTag)) return;
+        if (gameOver) return;
+
+        gameOver = true;
+        Debug.Log("💀 Deadzone triggered by: " + collision.name);
+
+        if (GameManager.Instance != null)
         {
-            if (gameOver) return;
-
-            gameOver = true;
-            Debug.Log("💀 Deadzone triggered by: " + collision.name);
-            // Tell the GameManager the game is over
-            if (GameManager.Instance != null)
-            {
-                GameManager.Instance.GameOver();
-            }
-            else
-            {
-                Debug.LogWarning("No GameManager found in scene!");
-            }
-
-            // Optionally disable the player
-            collision.gameObject.SetActive(false);
+            GameManager.Instance.GameOver();
         }
+        else
+        {
+            Debug.LogWarning("No GameManager found in scene! Reloading current scene as fallback.");
+            UnityEngine.SceneManagement.SceneManager.LoadScene(
+                UnityEngine.SceneManagement.SceneManager.GetActiveScene().name
+            );
+        }
+
+        // optional: disable player visuals/collisions so they stop moving while transitioning
+        collision.gameObject.SetActive(false);
     }
 }

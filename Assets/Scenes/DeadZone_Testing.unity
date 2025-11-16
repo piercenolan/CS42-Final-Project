@@ -336,7 +336,7 @@ GameObject:
   - component: {fileID: 562344838}
   m_Layer: 0
   m_Name: Square
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -424,6 +424,7 @@ MonoBehaviour:
   jump: 10
   wallJump: 8
   wallJumpLock: 0.2
+  bounce: 28
 --- !u!50 &562344837
 Rigidbody2D:
   serializedVersion: 4

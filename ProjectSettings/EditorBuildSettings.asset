@@ -8,4 +8,10 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 0
+    path: Assets/Scenes/DeadZone_Testing.unity
+    guid: ab44288c13331c049a3b5a26bd82c5f5
+  - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: 5e91453de40cb2c45b133e0e5765a031
   m_configObjects: {}
