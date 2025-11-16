@@ -5,10 +5,11 @@ using UnityEngine;
 public class PlayerMovement : MonoBehaviour
 {
     private Rigidbody2D body;
-    [SerializeField] private float speed;
-    [SerializeField] private float jump;
-    [SerializeField] private float wallJump;
+    [SerializeField] private float speed = 8f;
+    [SerializeField] private float jump = 12f;
+    [SerializeField] private float wallJump = 8f;
     [SerializeField] private float wallJumpLock = 0.2f;
+    [SerializeField] private float bounce = 28;
     private bool grounded;
     private bool walled;
     private int wallSide; //-1 right, 1 left
@@ -67,6 +68,13 @@ public class PlayerMovement : MonoBehaviour
                 wallSide = -1;  // Wall is to the right
             else
                 wallSide = 1; // Wall is to the left
+        }
+        else if (collision.gameObject.CompareTag("Bouncy"))
+        {
+            if (collision.transform.position.y < transform.position.y)
+            {
+                body.velocity = new Vector2(body.velocity.x, bounce);
+            }
         }
     }
 
