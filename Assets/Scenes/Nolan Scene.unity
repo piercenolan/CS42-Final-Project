@@ -654,6 +654,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1854532354488046011, guid: b69329e66cb80e548ac89f162c64dad5, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 19c37ee747f780c4eb8d80556f0cb533, type: 3}
     - target: {fileID: 8711856251331860370, guid: b69329e66cb80e548ac89f162c64dad5, type: 3}
       propertyPath: m_Name
       value: Ground
@@ -1560,11 +1564,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2596554529040283357, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
       propertyPath: m_LocalScale.x
-      value: 20
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2596554529040283357, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.19413851
+      value: -0.0918
       objectReference: {fileID: 0}
     - target: {fileID: 2596554529040283357, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1601,6 +1605,62 @@ PrefabInstance:
     - target: {fileID: 2596554529040283357, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5376041762672168349, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
+      propertyPath: m_Size.x
+      value: 12.944583
+      objectReference: {fileID: 0}
+    - target: {fileID: 5376041762672168349, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 4959e9add0aab1d4989727c34c5d6810, type: 3}
+    - target: {fileID: 5376041762672168349, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5376041762672168349, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5376041762672168349, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5376041762672168349, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
+      propertyPath: m_DrawMode
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5623111796426338415, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
+      propertyPath: m_SpriteTilingProperty.border.w
+      value: 0.125
+      objectReference: {fileID: 0}
+    - target: {fileID: 5623111796426338415, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
+      propertyPath: m_SpriteTilingProperty.border.x
+      value: 0.15625
+      objectReference: {fileID: 0}
+    - target: {fileID: 5623111796426338415, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
+      propertyPath: m_SpriteTilingProperty.border.y
+      value: 0.125
+      objectReference: {fileID: 0}
+    - target: {fileID: 5623111796426338415, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
+      propertyPath: m_SpriteTilingProperty.border.z
+      value: 0.15625
+      objectReference: {fileID: 0}
+    - target: {fileID: 5623111796426338415, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
+      propertyPath: m_SpriteTilingProperty.drawMode
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5623111796426338415, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
+      propertyPath: m_SpriteTilingProperty.newSize.x
+      value: 1.0170444
+      objectReference: {fileID: 0}
+    - target: {fileID: 5623111796426338415, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5623111796426338415, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6357597850897121529, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
       propertyPath: m_Name
