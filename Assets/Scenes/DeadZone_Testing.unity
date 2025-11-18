@@ -122,6 +122,99 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1001 &12037166
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 13986059}
+    m_Modifications:
+    - target: {fileID: 2023357805403088332, guid: 4a6f99814b30e9a4b8369574d5cb7e8a, type: 3}
+      propertyPath: m_Color.b
+      value: 0.25936267
+      objectReference: {fileID: 0}
+    - target: {fileID: 2023357805403088332, guid: 4a6f99814b30e9a4b8369574d5cb7e8a, type: 3}
+      propertyPath: m_Color.g
+      value: 0.53333336
+      objectReference: {fileID: 0}
+    - target: {fileID: 6878896972895407878, guid: 4a6f99814b30e9a4b8369574d5cb7e8a, type: 3}
+      propertyPath: m_Name
+      value: Deadzone (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7405648783396606873, guid: 4a6f99814b30e9a4b8369574d5cb7e8a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: 7405648783396606873, guid: 4a6f99814b30e9a4b8369574d5cb7e8a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7405648783396606873, guid: 4a6f99814b30e9a4b8369574d5cb7e8a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7405648783396606873, guid: 4a6f99814b30e9a4b8369574d5cb7e8a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7405648783396606873, guid: 4a6f99814b30e9a4b8369574d5cb7e8a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7405648783396606873, guid: 4a6f99814b30e9a4b8369574d5cb7e8a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7405648783396606873, guid: 4a6f99814b30e9a4b8369574d5cb7e8a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7405648783396606873, guid: 4a6f99814b30e9a4b8369574d5cb7e8a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7405648783396606873, guid: 4a6f99814b30e9a4b8369574d5cb7e8a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7405648783396606873, guid: 4a6f99814b30e9a4b8369574d5cb7e8a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 5618114331370651520, guid: 4a6f99814b30e9a4b8369574d5cb7e8a, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6878896972895407878, guid: 4a6f99814b30e9a4b8369574d5cb7e8a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 12037169}
+  m_SourcePrefab: {fileID: 100100000, guid: 4a6f99814b30e9a4b8369574d5cb7e8a, type: 3}
+--- !u!4 &12037167 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7405648783396606873, guid: 4a6f99814b30e9a4b8369574d5cb7e8a, type: 3}
+  m_PrefabInstance: {fileID: 12037166}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &12037168 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6878896972895407878, guid: 4a6f99814b30e9a4b8369574d5cb7e8a, type: 3}
+  m_PrefabInstance: {fileID: 12037166}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &12037169
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 12037168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9c3924e420c3fa47bb6cc35a0b32034, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetTag: Player
+  winSceneName: GameWon
 --- !u!1 &13986056
 GameObject:
   m_ObjectHideFlags: 0
@@ -215,6 +308,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 707693913}
+  - {fileID: 12037167}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &13986060
