@@ -2602,6 +2602,10 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4161197088893247466, guid: b69329e66cb80e548ac89f162c64dad5, type: 3}
+      propertyPath: m_IsTrigger
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8711856251331860370, guid: b69329e66cb80e548ac89f162c64dad5, type: 3}
       propertyPath: m_Name
       value: Ground (12)
