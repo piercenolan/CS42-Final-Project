@@ -8,7 +8,7 @@ public class MainMenuController : MonoBehaviour
     // called when the Play button is clicked
     public void PlayGame()
     {
-        // Ensure "Brody Scene" is added to your Build Settings!
+        // make sure "Brody Scene" is added to Build Settings
         SceneManager.LoadScene("Brody Scene");
     }
 }
