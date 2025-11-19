@@ -1498,7 +1498,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2596554529040283357, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
       propertyPath: m_LocalScale.x
-      value: 10.694777
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2596554529040283357, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1539,6 +1539,22 @@ PrefabInstance:
     - target: {fileID: 2596554529040283357, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5376041762672168349, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
+      propertyPath: m_Size.x
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5623111796426338415, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
+      propertyPath: m_Size.x
+      value: 10.05925
+      objectReference: {fileID: 0}
+    - target: {fileID: 5623111796426338415, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.0000026226044
+      objectReference: {fileID: 0}
+    - target: {fileID: 5623111796426338415, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
+      propertyPath: m_SpriteTilingProperty.newSize.x
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 6357597850897121529, guid: f3de5902780e99449a6f3a99bc7164f8, type: 3}
       propertyPath: m_Name
