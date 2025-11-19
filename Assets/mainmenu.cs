@@ -9,6 +9,6 @@ public class MainMenuController : MonoBehaviour
     public void PlayGame()
     {
         // make sure "Brody Scene" is added to Build Settings
-        SceneManager.LoadScene("Brody Scene");
+        SceneManager.LoadScene("Nolan Scene");
     }
 }

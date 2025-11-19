@@ -23,4 +23,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Brody Scene.unity
     guid: 314917c2266e9fc45a52b8f5492ea027
+  - enabled: 1
+    path: Assets/Scenes/Nolan Scene.unity
+    guid: 9af571ef805180b48804372892c5baf6
   m_configObjects: {}
