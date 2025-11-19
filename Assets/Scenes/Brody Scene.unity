@@ -1056,7 +1056,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5400947083235453607, guid: e2a523a084dd9ca42866520ca26f0c52, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 25.13
+      value: 24.95
       objectReference: {fileID: 0}
     - target: {fileID: 5400947083235453607, guid: e2a523a084dd9ca42866520ca26f0c52, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1579,7 +1579,7 @@ SpriteRenderer:
   m_Size: {x: 1, y: 1}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
 --- !u!4 &1162346755
